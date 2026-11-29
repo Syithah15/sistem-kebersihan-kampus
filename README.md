@@ -117,8 +117,8 @@ Gunakan akun berikut untuk mencoba aplikasi:
 
 | Peran | Email | Password |
 | --- | --- | --- |
-| Pelapor | pelapor@test.com | password123 |
-| Petugas | petugas@test.com | password123 |
+| Pelapor | pelapor@gmail.com | password123 |
+| Petugas | petugas@gmail.com | password123 |
 
 > Akun ini hanya untuk keperluan pengembangan dan demo. Jangan dipakai di lingkungan produksi.
 
